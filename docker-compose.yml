@@ -1,9 +1,7 @@
-version: '3.6'
-
 services:
 
   preview:
-    image: nginx:1.27-alpine
+    image: nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
     ports:
       - 10240:80
     volumes:
